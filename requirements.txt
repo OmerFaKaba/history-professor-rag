@@ -1,0 +1,16 @@
+# Environment Variable Management
+python-dotenv>=1.0.1
+
+# LangChain Ecosystem
+langchain>=0.1.16
+langchain-core>=0.1.45
+langchain-community>=0.0.34
+langchain-experimental>=0.0.57
+
+# Vector Database & Model Integrations
+chromadb>=0.4.24
+langchain-chroma>=0.1.0
+langchain-google-genai>=1.0.3
+
+# Document Parsing
+pypdf>=4.2.0
